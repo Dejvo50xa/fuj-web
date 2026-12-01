@@ -1,0 +1,23 @@
+{
+  "name": "fuj-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Nový web Flying Ultimate Junta (F.U.J.) – kopie fujultimate.cz v Reactu, data v JSON, archiv výsledků.",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate && vite build",
+    "preview": "vite preview",
+    "validate": "node scripts/validate-data.mjs",
+    "import:vysledky": "node scripts/import-vysledky.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}

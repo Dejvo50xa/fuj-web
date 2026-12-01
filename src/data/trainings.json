@@ -1,0 +1,32 @@
+{
+  "_meta": { "source": "https://fujultimate.cz/treninky/", "note": "Při změně sezóny uprav jen tento soubor." },
+  "price": { "single": 150, "currency": "Kč", "freeTrials": 3, "payment": "QR kód na tréninku nebo na webu; do zprávy jméno a datum tréninku. Sezónní paušál pro pravidelné účastníky – detaily na fuj.tymy.cz." },
+  "coaches": [
+    { "group": "Open", "names": "Patrik, Jáchym" },
+    { "group": "Women", "names": "Radka Masloviaková" },
+    { "group": "Mix a junioři", "names": "Bára, Kačer" }
+  ],
+  "seasons": [
+    {
+      "id": "outdoor",
+      "title": "Venkovní sezóna",
+      "period": "konec března – říjen",
+      "slots": [
+        { "day": 1, "from": "18:00", "to": "20:00", "group": "Všichni zkušení hráči", "place": "Areál FTVS", "map": "https://maps.app.goo.gl/Wak86aFMWa6Gjgfq7", "note": "v červenci a srpnu se nekoná" },
+        { "day": 3, "from": "19:00", "to": "21:00", "group": "Kluci (celopražský trénink)", "place": "Areál Podvinný mlýn", "map": "https://maps.app.goo.gl/HMRVyCQ1QLR6w6Wz7" },
+        { "day": 3, "from": "18:30", "to": "20:30", "group": "Holky (celopražský trénink)", "place": "Areál FTVS", "map": "https://maps.app.goo.gl/Wak86aFMWa6Gjgfq7" },
+        { "day": 1, "from": "16:30", "to": "18:00", "group": "Junioři a začátečníci", "place": "Hřiště Pod Marjánkou", "map": "https://maps.app.goo.gl/bXGrvvXuSMz1wRSP6", "note": "v červenci a srpnu se nekoná" }
+      ]
+    },
+    {
+      "id": "indoor",
+      "title": "Halová sezóna 2025/26",
+      "period": "listopad – únor",
+      "slots": [
+        { "day": 1, "from": "20:00", "to": "21:30", "group": "Zkušení hráči", "place": "Hala FC Zličín, Nedašovská 403/37", "map": "https://mapy.cz/s/cegalakuko" },
+        { "day": 1, "from": "17:00", "to": "18:30", "group": "Junioři 12–18 let", "place": "Nafukovací hala Na Hanspaulce 166/2", "map": "https://mapy.cz/s/lajujorohu", "note": "listopad – konec března" }
+      ]
+    }
+  ],
+  "indoorMonths": [11, 12, 1, 2]
+}

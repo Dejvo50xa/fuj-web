@@ -1,0 +1,9 @@
+{
+  "intro": "Fujárna je tradiční jednodenní turnaj určený především pro začínající a mírně pokročilé hráče. Fujárny jsou na české turnajové scéně už od roku 2010 a v halové sezóně se konají až tři termíny.",
+  "venue": { "name": "Kotlářka (sportoviště ČVUT, Praha 6)", "map": "https://mapy.cz/?q=Kotl%C3%A1%C5%99ka%20Praha" },
+  "events": [
+    { "name": "Fujárna 3", "date": "2023-03-04", "standings": ["Chlupaté žabičky", "FUJ", "FUS", "Hoko Čoko Diskýto", "Kachičky", "Gybot", "GJK", "Rakety Žižkoff", "Poletíme", "Atruc"], "spirit": "Chlupaté žabičky" },
+    { "name": "Fujárna 2", "date": "2023-01-07", "standings": ["Chlupaté žabičky", "Terrible Monkeys", "FUJ", "Kulatá Šachovnice", "SunSet", "yOLOTrubky", "GJK", "Atruc", "Skupina A", "BUFU"], "spirit": "Terrible Monkeys / Chlupaté žabičky" },
+    { "name": "Fujárna 1", "date": "2022-11-12", "standings": ["Sokol Křemže", "Hoko Čoko Diskýto", "Žabičky", "FUJ", "Kachny", "Happy Hippo Crew", "3SB", "Poletíme", "Prasátka", "Gybot"], "spirit": "Kachny" }
+  ]
+}

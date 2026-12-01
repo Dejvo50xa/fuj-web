@@ -1,0 +1,6 @@
+{
+  "rewrites": [{ "source": "/((?!assets/|.*\\..*).*)", "destination": "/index.html" }],
+  "redirects": [
+    { "source": "/en/:path*", "destination": "/:path*?lang=en", "permanent": false }
+  ]
+}

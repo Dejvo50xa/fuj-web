@@ -1,0 +1,48 @@
+{
+  "name": "Flying Ultimate Junta",
+  "short": "F.U.J.",
+  "tagline": "Ultimate frisbee Praha",
+  "founded": 1999,
+  "legal": { "name": "Flying Ultimate Junta z.s.", "ico": "22852867" },
+  "emails": { "info": "info@fujultimate.cz", "nabor": "nabor@fujultimate.cz" },
+  "board": [
+    { "name": "Vendula Cízlerová „Vendy“", "role": "předsedkyně VR", "email": "wendy.cizlerova@seznam.cz" },
+    { "name": "Bára Hrušáková", "role": "hlavní trenérka mládeže, členka VR", "email": "bara.hrusakova@gmail.com" },
+    { "name": "Lada Doležalová", "role": "hospodářka, členka VR", "email": "la.dol@seznam.cz" }
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/FUJprague",
+    "instagram": "https://www.instagram.com/fuj_ultimate_frisbee/",
+    "youtube": "https://www.youtube.com/user/fujultimatefrisbee",
+    "tymy": "https://fuj.tymy.cz",
+    "ultimatecentral": "https://euf.ultimatecentral.com/t/fuj"
+  },
+  "partners": [
+    { "name": "Česká asociace ultimate frisbee", "url": "https://www.czechultimate.cz/", "logo": "https://fujultimate.cz/wp-content/uploads/2021/05/cald_logo-300x159.png" },
+    { "name": "Hlavní město Praha", "url": "https://www.praha.eu/jnp/", "logo": "https://fujultimate.cz/wp-content/uploads/2020/11/220px-Logo_Praha-1-100x100.jpg" }
+  ],
+  "history": [
+    { "year": "90. léta", "text": "Frisbee dorazilo do Česka, v Praze se začínají scházet první nadšenci na neformálních trénincích." },
+    { "year": "1999", "text": "Američané pracující v Praze – David Brauchli, Jeff Leamer a Joe Veeser – zakládají tým F.U.J." },
+    { "year": "≈ 2000", "text": "K Američanům na Letné (dnešní výjezd z tunelu Blanka) se přidávají skauti z oddílu Záře. Mnozí zůstávají roky." },
+    { "year": "začátek 2000s", "text": "Klub jezdí na turnaje s áčkem i béčkem – v té době v Česku vzácnost." },
+    { "year": "2004–2005", "text": "S Američany Chrissem a Bobem vyhrává F.U.J. dvakrát po sobě mistrovství ČR v kategorii Open a hraje evropskou špičku." },
+    { "year": "2006–2014", "text": "Éra Prague Devils, hlavního rivala. Tým vedou mladí hráči – Nathan Heilmann, Vojtěch Prušák, Vojtěch Palouš – a velké nábory přivádějí skauty, studenty a gymnazisty." },
+    { "year": "2011", "text": "Titul mistrů ČR v kategorii Mix." },
+    { "year": "2014", "text": "Výhra nad Devils v semifinále MČR, ve finále stříbro." },
+    { "year": "2015", "text": "Jako „Figurky Slonů“ (spojení s Říčany) vyhrává F.U.J. MČR Open – poprvé po deseti letech." },
+    { "year": "2017", "text": "Další titul mistrů ČR v Openu. Poté odchází několik opor." },
+    { "year": "2018", "text": "Pro Evropskou ligu spojení s budějovickým 3SB." },
+    { "year": "2019", "text": "3SB+FUJ 6. na finále Evropské ligy (EUCF) – nejlepší výsledek českého mužského týmu do té doby. Ke klubu se později přidává Žlutá Zimnice." },
+    { "year": "2020", "text": "Mistři ČR Open, mistři plážového MČR v mixu, vítězství na TOP CAT v Polsku." },
+    { "year": "2024", "text": "TOP 8 na plážovém mistrovství světa klubů v Portimau (mix)." },
+    { "year": "2025", "text": "Double na halovém MČR – zlato v Openu i v Mixu. Stříbro na plážovém ME klubů v Gdaňsku a titul na plážovém MČR." },
+    { "year": "2026", "text": "Mistři ČR v Openu (finále 15:10 nad 3SB v Písku), stříbro v Mixu, bronz Women." }
+  ],
+  "fujband": {
+    "intro": "Fujband je zajímavý pojem. Kapela vznikla v roce 2013, když spolu začali hrát dva členové týmu. Hraje české písničky v hospodách, na turnajích i na týmových akcích a občas i na ulici.",
+    "songbook": "https://fujband.reklamanaswag.cz/",
+    "spotify": "https://open.spotify.com/playlist/1fDhUlylT3Y4AkKNruzTgg",
+    "spotifyEmbed": "https://open.spotify.com/embed/playlist/1fDhUlylT3Y4AkKNruzTgg"
+  }
+}

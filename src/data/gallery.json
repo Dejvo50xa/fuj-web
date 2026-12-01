@@ -1,0 +1,20 @@
+{
+  "_meta": { "note": "Alba zatím odkazují na původní NextGEN stránky. Při migraci fotek doplň pole cover/url (Google Photos, Zonerama, Flickr…).", "photographers": [ { "name": "Karel Tvrdík", "url": "https://www.zonerama.com/" }, { "name": "Klára Lipertová", "url": "https://klaralipertova.wixsite.com/photography" }, { "name": "Studio Pospíchal", "url": "https://www.facebook.com/studiopospichal" } ] },
+  "seasons": [
+    { "slug": "sezona-2022-23", "label": "2022/23", "albums": ["FUJárna #1 2022", "PD Hala 2022", "Igloo 2022", "Kvalifikace HMČR MIX 2022", "HMČR Open Women 2023", "Tmelení Seleška 2023", "Spring Invite Padova 2023", "Vienna Spring Break 2023", "Kvalifikace MČR MIX 2023", "MČR MIX 2023", "EBUCC Royan 2023", "MČR Open Women 2023"], "videos": 7 },
+    { "slug": "sezona-2021-22", "label": "2021/22", "albums": ["2021 FUJárna #1", "2021 Kvalifikace HMČR MIX", "HMČR MIX 2022", "Kvalifikace HMČR O&W 2022", "Tmelení Seleška 2022", "HMČR Open & Women 2022", "2022 FUJárna #3", "2022 Elite Invite", "2022 Kvalifikace MČR MIX", "2022 MČR MIX", "2022 AtruCup", "2022 MČR Beach MIX", "2022 MČR Open & Women", "2022 EUCF Caorle", "2022 Amaterak HK", "2022 JMČR O&W", "2022 EBUCC"], "videos": 2 },
+    { "slug": "sezona-2020-21", "label": "2020/21", "albums": ["TOP CAT 2021", "Atrucup 2021", "Kvalifikace MČR MIX 2021", "MČR MIX 2021", "Kvalifikace MČR Open 2021", "MČR Open & Women 2021", "XEUCF 2021"], "videos": 2 },
+    { "slug": "sezona-2019-20", "label": "2019/20", "albums": ["Tmelení Seleška 2020", "HMČR Open & Women 2020", "Kvalifikace HMČR Open & Women 2020", "HMČR MIX 2020", "Kvalifikace HMČR MIX 2019/2020", "JHMČR MIX 2019/2020", "1. hala 2019/20", "Přáteláky jaro 2020", "AtruCup 2020", "MČR Beach MIX 2020", "TOP CAT 2020", "Kvalifikace MČR O&W 2020", "MČR Open & Women 2020", "Kvalifikace MČR MIX 2020"], "videos": 0 },
+    { "slug": "sezona-2018-19", "label": "2018/19", "albums": ["Frisbee galavečer 2019", "EUCF 2019, Caorle", "MČR Open & Women 2019", "MČR MIX Beach 2019", "EUCR-E O+W 2019", "EUCQ Šardice 2019", "Kvalifikace MČR MIX 2019", "MČR MIX 2019", "Kvalifikace HMČR Open & Women 2019", "HMČR MIX 2019", "1. hala 2018/19"], "videos": 3 },
+    { "slug": "sezona-2017-18", "label": "2017/18", "albums": ["Frisbee galavečer 2018", "EUCF 2018", "EUCR 2018", "EBUC 2018 – YellowFujever", "Atrucup 2018", "Berlin Beach Tournament 2018", "EUCQ-E 2018", "2. Kvalifikace MČR Open & Women 2018", "Kvalifikace MČR Open & Woman 2018", "MČR MIX 2018", "Hamburg Rumble 2018", "Vienna Spring Break 2018", "Prague Winter 2018", "HMČR Open & Women 2018", "HMČR MIX 2018", "Kvalifikace HMČR Open & Women 2018", "2. FUJárna 2017/18", "1. FUJárna 2017/18", "JHMČR MIX 2017/18", "1. hala 2017/18"], "videos": 1 },
+    { "slug": "sezona-2016-17", "label": "2016/17", "albums": ["EUCF 2017", "EUCR 2017", "MČR Open & Women 2017", "Windmill 2017", "Kvalifikace MČR MIX 2017", "Hamburg Rumble 2017", "Kvalifikace HMČR Open & Women 2017", "HMČR MIX 2017", "Kvalifikace HMČR MIX o 2. ligu"], "videos": 3 },
+    { "slug": "sezona-2015-16", "label": "2015/16", "albums": ["Tréninky 2016", "MČR MIX 2016", "EUCQ Šardice 2016", "FUJ Tmelení 2016", "Prague Winter 2016"], "videos": 1 },
+    { "slug": "sezona-2014-15", "label": "2014/15", "albums": ["CZ Kimle 2015", "MČR Open & Women + oslava 2015", "EUCF 2015", "EUCR 2015", "Bruggy 2015", "Kvalifikace MČR Open & Woman 2015", "Tmelení FUJ 2015"], "videos": 2 },
+    { "slug": "sezona-2013-14", "label": "2013/14", "albums": [], "videos": 0 },
+    { "slug": "sezona-2012-13", "label": "2012/13", "albums": ["MČR 2013 Open Women"], "videos": 1 },
+    { "slug": "sezona-2011-12", "label": "2011/12", "albums": ["Tom´s Tourney 2012", "MČR Open Women 2012", "Soustředění 2012"], "videos": 0 },
+    { "slug": "sezona-2010-11", "label": "2010/11", "albums": ["HMČR MIX 2010", "HMČR Open Women 2010", "MČR MIX 2011", "MČR Open Women 2011"], "videos": 0 },
+    { "slug": "sezona-2009-10", "label": "2009/10", "albums": ["HMČR 2009 MIX", "Soustředění 2010"], "videos": 0 },
+    { "slug": "2006-07", "label": "2006/07", "albums": ["MČR 2007"], "videos": 0 }
+  ]
+}

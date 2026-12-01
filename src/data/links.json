@@ -1,0 +1,46 @@
+[
+  { "group": "F.U.J. média", "links": [
+    ["Facebook", "https://www.facebook.com/FUJprague"],
+    ["Instagram", "https://www.instagram.com/fuj_ultimate_frisbee/"],
+    ["YouTube", "https://www.youtube.com/user/fujultimatefrisbee"],
+    ["Týmy (docházka, platby)", "https://fuj.tymy.cz"],
+    ["#hrajfrisbee", "https://hrajfrisbee.cz"]
+  ]},
+  { "group": "Fujband", "links": [
+    ["Zpěvník", "https://fujband.reklamanaswag.cz/"],
+    ["Spotify playlist", "https://open.spotify.com/playlist/1fDhUlylT3Y4AkKNruzTgg"]
+  ]},
+  { "group": "Česká asociace ultimate frisbee", "links": [
+    ["Web ČAU", "https://www.czechultimate.cz/"],
+    ["Výsledky soutěží", "https://vysledky.frisbee.cz"],
+    ["Facebook", "https://www.facebook.com/caufrisbee"],
+    ["Instagram", "https://www.instagram.com/caufrisbee/"],
+    ["YouTube", "https://www.youtube.com/@caufrisbee"],
+    ["Podcast Sajdlajna", "https://open.spotify.com/show/78NZslapSXn2rBbecszkly"],
+    ["Soutěžní řád", "https://www.czechultimate.cz/soutezni-rad"],
+    ["Pravidla a dokumenty", "https://www.czechultimate.cz/dokumenty"]
+  ]},
+  { "group": "Spřátelené týmy", "links": [
+    ["3SB (České Budějovice)", "http://3sb.cz"],
+    ["Chupacabras (Žďár nad Sázavou)", "http://chupacabras.cz"]
+  ]},
+  { "group": "Ultimate jinde", "links": [
+    ["Ultimo.cz – e-shop", "https://www.ultimo.cz"],
+    ["Ultimate EMU", "http://www.ultimatemu.cz"],
+    ["Ultimate Central – F.U.J.", "https://euf.ultimatecentral.com/t/fuj"],
+    ["Ultimate Central – Yellow Block Women", "https://euf.ultimatecentral.com/t/yellow-block-women"],
+    ["PALUF", "https://www.paluf.cz"],
+    ["European Ultimate Federation", "https://www.ultimatefederation.eu"],
+    ["WFDF", "https://wfdf.sport"]
+  ]},
+  { "group": "Foto a video", "links": [
+    ["Klára Lipertová – web", "https://klaralipertova.wixsite.com/photography"],
+    ["Klára Lipertová – Flickr", "https://www.flickr.com/photos/135766973@N08"],
+    ["Klára Lipertová – Instagram", "https://www.instagram.com/klaralipertova_ultimate"],
+    ["Studio Pospíchal", "https://www.facebook.com/studiopospichal"]
+  ]},
+  { "group": "Podporují nás", "links": [
+    ["Hlavní město Praha", "https://www.praha.eu/"],
+    ["ČAU Frisbee", "https://www.czechultimate.cz/"]
+  ]}
+]
