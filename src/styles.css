@@ -97,6 +97,7 @@ small, .muted { color: var(--muted); }
 
 .results-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
 .results-table td, .results-table th { padding: .55rem .5rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.results-table.full td:first-child { white-space: nowrap; }
 .results-table th { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .results-table .p { white-space: nowrap; font-weight: 600; width: 8rem; }
 .results-table .note { color: var(--muted); font-size: .82rem; max-width: 260px; }
@@ -182,3 +183,17 @@ code { background: #f3f3f3; padding: .1em .35em; border-radius: 3px; font-size: 
   .titles, .albums, .link-groups { columns: 1; }
   .results-table.full td:nth-child(6), .results-table.full th:nth-child(6) { display: none; }
 }
+
+/* Hráči a sestavy */
+.medals { display: inline-flex; gap: .3rem; }
+.medals .m { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6rem; height: 1.6rem; padding: 0 .35rem; border-radius: 999px; color: #fff; font-weight: 800; font-size: .75rem; }
+.medals .m1 { background: var(--gold); } .medals .m2 { background: var(--silver); } .medals .m3 { background: var(--bronze); }
+.players-table td, .players-table th { white-space: nowrap; }
+.profile-name { font-size: 2rem; font-weight: 800; margin: 0; }
+.results-table tr.is-medal td:first-child { box-shadow: inset 3px 0 0 var(--gold); }
+.link-btn { background: none; border: 0; padding: 0; font: 600 .85rem var(--font); color: var(--brand); cursor: pointer; text-decoration: underline; white-space: nowrap; }
+.lineup-row td { background: #fafafa; }
+.lineup { list-style: none; margin: 0; padding: .3rem 0; columns: 3; column-gap: 1.5rem; font-size: .88rem; }
+.lineup li { break-inside: avoid; padding: .15rem 0; }
+.lineup .num { display: inline-block; width: 1.8rem; color: var(--muted); font-weight: 600; }
+@media (max-width: 767px) { .lineup { columns: 1; } }

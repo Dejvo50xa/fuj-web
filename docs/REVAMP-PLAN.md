@@ -12,7 +12,11 @@ Repo je záměrně **věrná kopie** původního webu (stejné URL, menu, layout
 - [x] SEO: meta description, OG, JSON-LD SportsTeam, sitemap, robots
 - [x] Validace dat před buildem + import výsledků z vysledky.frisbee.cz
 
+- [x] Sestavy 2025–2026 (25 turnajů) + profily hráčů `/hrac/:slug` s medailemi, tituly a G+A
+- [x] Přehled všech hráčů `/hraci/` s řazením a hledáním
+
 ## Fáze 1 – obsah (bez designu)
+- [ ] Doplnit sestavy před 2025 (prioritně tituly: HMČR 2025, MČR 2020, 2017, 2015)
 - [ ] Ověřit FAQ na náboru a texty, které jsem doplnil (označeno v README)
 - [ ] Nový plakát náboru 2026/27, aktuální header fotka
 - [ ] Doplnit FUJárny 2023–2026, MČR 2006–2013, sjednotit 2019

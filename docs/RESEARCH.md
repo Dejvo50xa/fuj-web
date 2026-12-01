@@ -38,6 +38,11 @@
 - **czechultimate.cz/archiv** – články s výsledky halových, plážových a juniorských MČR 2023–2026 a mezinárodních akcí.
 - **euf.ultimatecentral.com/t/fuj** – EUCF/EUCR historie; chráněno Cloudflare, ručně doplnit 2016–2022 detaily.
 
+## Sestavy
+- **2025–2026:** 25 sestav F.U.J. / F.U.J. B z vysledky.frisbee.cz (`/tournaments/<id>/team/<id>/roster/`), včetně gólů a asistencí tam, kde je turnaj vedl. U kvalifikací a části turnajů jsou jen jména.
+- **Před 2025:** nejsou veřejně dostupné strojově – Ultimate Central (EUCF/EUCR soupisky) je za Cloudflare ochranou, starý evidenční systém ČAU (evidence.czechultimate.cz) nejde načíst. Zdroje k ručnímu doplnění: soupisky na Ultimate Central, fotky týmů z galerií, archiv fuj.tymy.cz, paměť hráčů.
+- Halové MČR leden–únor 2025 (zlato Open i Mix) ve vysledky.frisbee.cz ještě nejsou → sestavy chybí, stojí za to doplnit ručně jako první.
+
 ## Co ještě dohledat ručně
 - Umístění na MČR 2006–2013 (mimo tituly) a EUCF 2014–2018 detaily (místa konání).
 - Divize F.U.J. na EBUCC 2025 v Gdaňsku (článek ČAU ji neuvádí).

@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs'
 
 const { results } = JSON.parse(readFileSync(new URL('../src/data/results.json', import.meta.url)))
+const { lineups } = JSON.parse(readFileSync(new URL('../src/data/lineups.json', import.meta.url)))
 const COMPS = ['mcr', 'hmcr', 'beach-mcr', 'junior', 'kvali', 'intl', 'eucf', 'tournament']
 const DIVS = ['open', 'women', 'mix', 'junior-open', 'junior-women', 'junior-mix', 'u20']
 const SEASONS = ['outdoor', 'indoor', 'beach']
@@ -20,10 +21,13 @@ results.forEach((r, i) => {
   const key = [r.year, r.comp, r.division, r.event, r.team, r.place].join('|')
   if (seen.has(key)) errors.push(`${at}: duplicitní záznam`)
   seen.add(key)
+  if (r.lineup && !lineups[r.lineup]) errors.push(`${at}: sestava "${r.lineup}" v lineups.json neexistuje`)
 })
 
 if (errors.length) {
   console.error(`✗ results.json: ${errors.length} chyb\n` + errors.join('\n'))
   process.exit(1)
 }
-console.log(`✓ results.json OK (${results.length} záznamů)`)
+const used = new Set(results.map((r) => r.lineup).filter(Boolean))
+for (const k of Object.keys(lineups)) if (!used.has(k)) console.warn(`! sestava ${k} není navázaná na žádný výsledek`)
+console.log(`✓ results.json OK (${results.length} záznamů, ${used.size} sestav)`)

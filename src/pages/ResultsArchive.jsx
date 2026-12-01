@@ -1,6 +1,7 @@
-import { useMemo, useState } from 'react'
+import { Fragment, useMemo, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Page } from '../components/Page.jsx'
-import { COMPS, DIVISIONS, SOURCES, fmtDate, medal, placeLabel, results } from '../lib.js'
+import { COMPS, DIVISIONS, SOURCES, fmtDate, lineups, medal, placeLabel, playerSlug, results } from '../lib.js'
 
 // NOVÁ SEKCE: interaktivní archiv výsledků 2004–dnes (filtry, statistiky, graf, export CSV).
 const minYear = Math.min(...results.map((r) => r.year))
@@ -13,6 +14,8 @@ export default function ResultsArchive() {
   const [onlyMedals, setOnlyMedals] = useState(false)
   const [showKvali, setShowKvali] = useState(false)
   const [q, setQ] = useState('')
+  const [open, setOpen] = useState(() => new Set())
+  const toggle = (i) => setOpen((s) => { const n = new Set(s); n.has(i) ? n.delete(i) : n.add(i); return n })
 
   const rows = useMemo(() => results.filter((r) =>
     (div === 'all' || r.division === div || (div === 'junior' && /junior|u20/.test(r.division))) &&
@@ -20,7 +23,7 @@ export default function ResultsArchive() {
     r.year >= from &&
     (!onlyMedals || r.place <= 3) &&
     (showKvali || r.comp !== 'kvali' || comp === 'kvali') &&
-    (!q || `${r.event} ${r.location} ${r.team} ${r.note}`.toLowerCase().includes(q.toLowerCase()))
+    (!q || `${r.event} ${r.location} ${r.team} ${r.note} ${r.lineup ? lineups[r.lineup].players.map((p) => p[1]).join(' ') : ''}`.toLowerCase().includes(q.toLowerCase()))
   ), [div, comp, from, onlyMedals, showKvali, q])
 
   const count = (p) => rows.filter((r) => r.place === p).length
@@ -74,7 +77,7 @@ export default function ResultsArchive() {
           </select>
         </label>
         <label className="grow">Hledat
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Písek, EUCF, 3SB…" />
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Písek, EUCF, 3SB, jméno hráče…" />
         </label>
         <label className="check"><input type="checkbox" checked={onlyMedals} onChange={(e) => setOnlyMedals(e.target.checked)} /> jen medaile</label>
         <label className="check"><input type="checkbox" checked={showKvali} onChange={(e) => setShowKvali(e.target.checked)} /> i kvalifikace</label>
@@ -100,18 +103,30 @@ export default function ResultsArchive() {
 
       <div className="table-scroll">
         <table className="results-table full">
-          <thead><tr><th>Rok</th><th>Umístění</th><th>Akce</th><th>Divize</th><th>Tým</th><th>Poznámka</th><th>Zdroj</th></tr></thead>
+          <thead><tr><th>Rok</th><th>Umístění</th><th>Akce</th><th>Divize</th><th>Tým</th><th>Poznámka</th><th>Sestava</th><th>Zdroj</th></tr></thead>
           <tbody>
             {rows.map((r, i) => (
-              <tr key={i}>
+              <Fragment key={i}>
+              <tr>
                 <td>{r.date ? fmtDate(r.date) : r.year}</td>
                 <td><span className={`place ${medal(r.place) || ''}`}>{placeLabel(r)}</span></td>
                 <td><strong>{r.event}</strong>{r.location && <small> · {r.location}</small>}</td>
                 <td>{DIVISIONS[r.division]}</td>
                 <td>{r.team}</td>
                 <td className="note">{r.note}</td>
+                <td>{r.lineup ? <button className="link-btn" aria-expanded={open.has(i)} onClick={() => toggle(i)}>{open.has(i) ? 'skrýt' : `${lineups[r.lineup].players.length} hráčů`}</button> : <small className="muted">–</small>}</td>
                 <td>{r.url ? <a href={r.url} target="_blank" rel="noreferrer">{SOURCES[r.source]}</a> : <small>{SOURCES[r.source]}</small>}</td>
               </tr>
+              {open.has(i) && (
+                <tr className="lineup-row"><td colSpan={8}>
+                  <ul className="lineup">
+                    {lineups[r.lineup].players.map(([n, name, g, a]) => (
+                      <li key={name}><span className="num">{n || ''}</span><Link to={`/hrac/${playerSlug(name)}/`}>{name}</Link>{lineups[r.lineup].stats && <small> {g}+{a}</small>}</li>
+                    ))}
+                  </ul>
+                </td></tr>
+              )}
+              </Fragment>
             ))}
           </tbody>
         </table>

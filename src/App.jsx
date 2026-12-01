@@ -16,6 +16,7 @@ import Fujband from './pages/Fujband.jsx'
 import Contacts from './pages/Contacts.jsx'
 import Links from './pages/Links.jsx'
 import NotFound from './pages/NotFound.jsx'
+import PlayerProfile from './pages/PlayerProfile.jsx'
 
 export default function App() {
   const { pathname, search } = useLocation()
@@ -48,6 +49,7 @@ export default function App() {
           <Route path="/vysledky/" element={<ResultsArchive />} />
           <Route path="/hraci/" element={<Players />} />
           <Route path="/list/:division/" element={<Roster />} />
+          <Route path="/hrac/:slug/" element={<PlayerProfile />} />
           <Route path="/flying-ultimate-junta/historie/" element={<History />} />
           <Route path="/fujarny/" element={<Fujarna />} />
           <Route path="/treninky/" element={<Trainings />} />

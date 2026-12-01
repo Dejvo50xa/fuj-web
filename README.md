@@ -19,7 +19,10 @@ Nasazení: Vercel (Framework preset **Vite**). Rewrites pro SPA jsou ve `vercel.
 | `/treninky/` | karty podle sezóny, aktuální sezóna je zvýrazněná |
 | `/nabor/` | FAQ *(texty FAQ jsou návrh – ověřit)* |
 | `/flying-ultimate-junta/historie/` | časová osa místo souvislého textu |
-| `/list/open/`, `/list/women/` | hledání v soupisce |
+| `/list/open/`, `/list/women/` | hledání v soupisce, medaile u jména, proklik na profil |
+| `/hraci/` | **všichni hráči a hráčky** (132) – hledání, řazení podle medailí / turnajů / bodů |
+| `/hrac/<jmeno>/` | **profil hráče** – kde všude hrál, medaile, tituly, góly a asistence |
+| sestavy | u výsledků od 2025 tlačítko „N hráčů“ → sestava s G+A, vyhledávání podle jména hráče |
 | SEO | meta description, Open Graph, JSON-LD, sitemap.xml, robots.txt |
 
 ## Struktura
@@ -30,7 +33,9 @@ src/
   lib.js             číselníky soutěží/divizí, pomocné funkce
   data/
     results.json     ← výsledky (hlavní zdroj pro /uspechy/ i /vysledky/)
-    rosters.json     soupisky
+    rosters.json     aktuální soupisky Open / Women
+    lineups.json     sestavy na turnajích (klíč "<ID turnaje>|<tým>") + góly/asistence
+    player-aliases.json  sjednocení jmen (Bára → Barbora…)
     trainings.json   rozpis tréninků, ceny, trenéři
     fujarny.json     turnaje FUJárna
     gallery.json     sezóny a alba
@@ -55,6 +60,14 @@ Do `src/data/results.json` přidej řádek:
 ```
 Nebo nech skript najít nové turnaje: `npm run import:vysledky` → `scripts/out/vysledky-candidates.json`, zkontroluj a zkopíruj.
 `npm run build` tě upozorní na překlep v `comp`/`division` nebo na duplicitu.
+
+## Jak přidat sestavu
+1. `npm run import:vysledky` stáhne z vysledky.frisbee.cz i soupisky → `scripts/out/lineups-candidates.json`.
+2. Zkopíruj sestavu do `src/data/lineups.json` a u výsledku v `results.json` doplň `"lineup": "<ID turnaje>|F.U.J."`.
+3. Starší turnaje (před 2025) zadej ručně ve stejném formátu `[číslo, "Jméno Příjmení", góly, asistence]` s `"stats": false`, pokud statistiky nejsou.
+4. Pokud se hráč objeví pod dvěma jmény, přidej řádek do `player-aliases.json`.
+
+Profily hráčů a počty medailí se počítají automaticky (medaile = umístění 1–3 mimo kvalifikace).
 
 ## Jak změnit tréninky na novou sezónu
 Uprav jen `src/data/trainings.json` (časy, místa, odkaz na mapu, `indoorMonths`). Widget „Nejbližší trénink“ se přepočítá sám.
