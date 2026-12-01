@@ -11,22 +11,22 @@ export default function ResultsArchive() {
   const [div, setDiv] = useState('all')
   const [comp, setComp] = useState('all')
   const [from, setFrom] = useState(minYear)
-  const [onlyMedals, setOnlyMedals] = useState(false)
+  const [medalF, setMedalF] = useState('all')
   const [showKvali, setShowKvali] = useState(false)
   const [q, setQ] = useState('')
   const [open, setOpen] = useState(() => new Set())
   const toggle = (i) => setOpen((s) => { const n = new Set(s); n.has(i) ? n.delete(i) : n.add(i); return n })
 
-  const rows = useMemo(() => results.filter((r) =>
+  const baseRows = useMemo(() => results.filter((r) =>
     (div === 'all' || r.division === div || (div === 'junior' && /junior|u20/.test(r.division))) &&
     (comp === 'all' || r.comp === comp) &&
     r.year >= from &&
-    (!onlyMedals || r.place <= 3) &&
     (showKvali || r.comp !== 'kvali' || comp === 'kvali') &&
     (!q || `${r.event} ${r.location} ${r.team} ${r.note} ${r.lineup ? lineups[r.lineup].players.map((p) => p[1]).join(' ') : ''}`.toLowerCase().includes(q.toLowerCase()))
-  ), [div, comp, from, onlyMedals, showKvali, q])
+  ), [div, comp, from, showKvali, q])
+  const rows = useMemo(() => baseRows.filter((r) => medalF === 'all' || (medalF === 'any' ? r.place <= 3 : r.place === +medalF)), [baseRows, medalF])
 
-  const count = (p) => rows.filter((r) => r.place === p).length
+  const count = (p) => baseRows.filter((r) => r.place === p).length
   const byYear = useMemo(() => {
     const m = {}
     rows.forEach((r) => {
@@ -52,9 +52,11 @@ export default function ResultsArchive() {
       <p className="lead">Kompletní přehled výsledků F.U.J. od prvních titulů v roce 2004 po současnost – domácí mistrovství, halové a plážové MČR, junioři, Evropská liga a mezinárodní turnaje.</p>
 
       <div className="medal-strip">
-        <div className="gold"><strong>{count(1)}</strong><span>zlato</span></div>
-        <div className="silver"><strong>{count(2)}</strong><span>stříbro</span></div>
-        <div className="bronze"><strong>{count(3)}</strong><span>bronz</span></div>
+        {[[1, 'gold', 'zlato'], [2, 'silver', 'stříbro'], [3, 'bronze', 'bronz']].map(([p, cls, label]) => (
+          <button key={p} className={`${cls} ${medalF === String(p) ? 'on' : ''}`} onClick={() => setMedalF(medalF === String(p) ? 'all' : String(p))} title="Kliknutím vyfiltruješ">
+            <strong>{count(p)}</strong><span>{label}</span>
+          </button>
+        ))}
         <div><strong>{rows.length}</strong><span>záznamů</span></div>
       </div>
 
@@ -79,7 +81,12 @@ export default function ResultsArchive() {
         <label className="grow">Hledat
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Písek, EUCF, 3SB, jméno hráče…" />
         </label>
-        <label className="check"><input type="checkbox" checked={onlyMedals} onChange={(e) => setOnlyMedals(e.target.checked)} /> jen medaile</label>
+        <label>Medaile
+          <select value={medalF} onChange={(e) => setMedalF(e.target.value)}>
+            <option value="all">Vše</option><option value="any">Jakákoli medaile</option>
+            <option value="1">🥇 Zlato</option><option value="2">🥈 Stříbro</option><option value="3">🥉 Bronz</option>
+          </select>
+        </label>
         <label className="check"><input type="checkbox" checked={showKvali} onChange={(e) => setShowKvali(e.target.checked)} /> i kvalifikace</label>
         <button className="button ghost" onClick={exportCsv}>Export CSV</button>
       </div>

@@ -17,9 +17,13 @@ const SORTS = {
 export default function Players() {
   const [q, setQ] = useState('')
   const [sort, setSort] = useState('medals')
+  const [medalF, setMedalF] = useState('all')
   const rows = useMemo(
-    () => players.filter((p) => `${p.name} ${p.nicks.join(' ')} ${p.numbers.join(' ')}`.toLowerCase().includes(q.toLowerCase())).sort(SORTS[sort].fn),
-    [q, sort],
+    () => players
+      .filter((p) => `${p.name} ${p.nicks.join(' ')} ${p.numbers.join(' ')}`.toLowerCase().includes(q.toLowerCase()))
+      .filter((p) => medalF === 'all' || (medalF === 'any' ? p.medalCount > 0 : p.medals[medalF] > 0))
+      .sort(['1', '2', '3'].includes(medalF) ? (a, b) => b.medals[medalF] - a.medals[medalF] || SORTS[sort].fn(a, b) : SORTS[sort].fn),
+    [q, sort, medalF],
   )
   return (
     <Page title="Hráči" wide>
@@ -32,10 +36,16 @@ export default function Players() {
         ))}
       </div>
 
-      <h2>Všichni hráči a hráčky <small>({players.length})</small></h2>
+      <h2>Všichni hráči a hráčky <small>({rows.length}{rows.length !== players.length ? ` z ${players.length}` : ''})</small></h2>
       <p className="muted">Klikni na jméno a uvidíš, kde všude hráč/ka za F.U.J. nastoupil/a a kolik má medailí. Sestavy máme od halové sezóny 2023/24 (oficiální výsledky ČAU a jejich archiv).</p>
       <div className="filters">
         <label className="grow">Hledat<input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Jméno, přezdívka nebo číslo…" /></label>
+        <label>Medaile
+          <select value={medalF} onChange={(e) => setMedalF(e.target.value)}>
+            <option value="all">Všichni</option><option value="any">Kdo má medaili</option>
+            <option value="1">🥇 Má zlato</option><option value="2">🥈 Má stříbro</option><option value="3">🥉 Má bronz</option>
+          </select>
+        </label>
         <label>Řadit podle
           <select value={sort} onChange={(e) => setSort(e.target.value)}>
             {Object.entries(SORTS).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}

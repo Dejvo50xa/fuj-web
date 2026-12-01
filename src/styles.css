@@ -79,6 +79,8 @@ small, .muted { color: var(--muted); }
 .stats div, .medal-strip div { background: var(--brand-light); border-radius: 8px; padding: 1rem; text-align: center; }
 .stats strong, .medal-strip strong { display: block; font-size: 2rem; font-weight: 800; color: var(--brand); line-height: 1.1; }
 .stats span, .medal-strip span { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
+.medal-strip button { border: 2px solid transparent; border-radius: 8px; padding: 1rem; text-align: center; font-family: var(--font); cursor: pointer; }
+.medal-strip button.on { border-color: currentColor; }
 .medal-strip .gold { background: #faf3dc; } .medal-strip .gold strong { color: #9a7a10; }
 .medal-strip .silver { background: #eef0f2; } .medal-strip .silver strong { color: #5d6670; }
 .medal-strip .bronze { background: #f6ebe0; } .medal-strip .bronze strong { color: #8a5729; }
