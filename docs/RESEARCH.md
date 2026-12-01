@@ -40,7 +40,8 @@
 
 ## Sestavy
 - **2025–2026:** 25 sestav F.U.J. / F.U.J. B z vysledky.frisbee.cz (`/tournaments/<id>/team/<id>/roster/`), včetně gólů a asistencí tam, kde je turnaj vedl. U kvalifikací a části turnajů jsou jen jména.
-- **Před 2025:** nejsou veřejně dostupné strojově – Ultimate Central (EUCF/EUCR soupisky) je za Cloudflare ochranou, starý evidenční systém ČAU (evidence.czechultimate.cz) nejde načíst. Zdroje k ručnímu doplnění: soupisky na Ultimate Central, fotky týmů z galerií, archiv fuj.tymy.cz, paměť hráčů.
+- **2023/24–2024/25:** obnoveno ze starého systému přes Internet Archive – 23 sestav, viz `docs/ARCHIV-OBNOVA.md`.
+- **Před 2023/24:** nejsou veřejně dostupné strojově – Ultimate Central (EUCF/EUCR soupisky) je za Cloudflare ochranou, starý evidenční systém ČAU (evidence.czechultimate.cz) nejde načíst. Zdroje k ručnímu doplnění: soupisky na Ultimate Central, fotky týmů z galerií, archiv fuj.tymy.cz, paměť hráčů.
 - Halové MČR leden–únor 2025 (zlato Open i Mix) ve vysledky.frisbee.cz ještě nejsou → sestavy chybí, stojí za to doplnit ručně jako první.
 
 ## Co ještě dohledat ručně

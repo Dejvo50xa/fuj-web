@@ -9,7 +9,7 @@
    "place": "číselné umístění (pro řazení), u rozmezí horní hranice",
    "placeLabel": "volitelně text, pokud nejde jen o číslo (např. '9.–10.')",
    "team": "pod jakým jménem tým hrál (F.U.J., F.U.J. B, 3SB+FUJ, Figurky Slonů…)",
-   "source": "fujultimate = stará stránka Úspěchy | cau = czechultimate.cz | vysledky = vysledky.frisbee.cz",
+   "source": "fujultimate = stará stránka Úspěchy | cau = czechultimate.cz | vysledky = vysledky.frisbee.cz | archiv = starý systém vysledky.frisbee.cz (Ultiorganizer) zachovaný v Internet Archive",
    "lineup": "klíč \"<ID turnaje>|<tým>\" do lineups.json (sestava + góly/asistence)"
   }
  },
@@ -399,7 +399,8 @@
    "team": "F.U.J.",
    "note": "finále 10:8 nad Terrible Monkeys",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2025/04/08/HMCRow.html"
+   "url": "https://www.czechultimate.cz/2025/04/08/HMCRow.html",
+   "lineup": "a1698|F.U.J."
   },
   {
    "year": 2025,
@@ -427,7 +428,8 @@
    "team": "F.U.J.",
    "note": "finále 14:11 nad Durangou",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2025/03/11/HMCRmix.html"
+   "url": "https://www.czechultimate.cz/2025/03/11/HMCRmix.html",
+   "lineup": "a1532|F.U.J."
   },
   {
    "year": 2025,
@@ -442,7 +444,99 @@
    "team": "F.U.J.",
    "note": "o 3. místo 11:2 s Terrible Monkeys",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2025/01/13/JHMCR24.html"
+   "url": "https://www.czechultimate.cz/2025/01/13/JHMCR24.html",
+   "lineup": "a1485|F.U.J."
+  },
+  {
+   "year": 2025,
+   "season": "outdoor",
+   "comp": "junior",
+   "division": "junior-open",
+   "event": "Juniorské MČR (U20 Open)",
+   "place": 1,
+   "note": "mistři ČR juniorů",
+   "team": "F.U.J.",
+   "source": "archiv"
+  },
+  {
+   "year": 2025,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "women",
+   "event": "Kvalifikace HMČR – Praha",
+   "place": 1,
+   "note": "halová sezóna 2024/25",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1676",
+   "lineup": "a1676|F.U.J."
+  },
+  {
+   "year": 2025,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "mix",
+   "event": "Kvalifikace HMČR – Praha",
+   "place": 4,
+   "note": "halová sezóna 2024/25",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1508",
+   "lineup": "a1508|F.U.J."
+  },
+  {
+   "year": 2025,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "mix",
+   "event": "Kvalifikace HMČR – Praha",
+   "place": 5,
+   "note": "halová sezóna 2024/25",
+   "team": "F.U.J. B",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1511",
+   "lineup": "a1511|F.U.J. B"
+  },
+  {
+   "year": 2025,
+   "season": "indoor",
+   "comp": "hmcr",
+   "division": "mix",
+   "event": "Halové MČR – 2. liga",
+   "place": 1,
+   "placeLabel": "1. (2. liga)",
+   "note": "halová sezóna 2024/25; finále 10:7 s Prague Devils B",
+   "team": "F.U.J. B",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1535",
+   "lineup": "a1535|F.U.J. B"
+  },
+  {
+   "year": 2025,
+   "season": "indoor",
+   "comp": "hmcr",
+   "division": "open",
+   "event": "Halové MČR – 3. liga",
+   "place": 5,
+   "placeLabel": "5. (3. liga)",
+   "note": "halová sezóna 2024/25; umístění odvozeno ze zápasů",
+   "team": "F.U.J. B",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1718",
+   "lineup": "a1718|F.U.J. B"
+  },
+  {
+   "year": 2025,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "u20",
+   "event": "Kvalifikace JHMČR U20 – Západ",
+   "place": 7,
+   "note": "halová sezóna 2024/25",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1468",
+   "lineup": "a1468|F.U.J."
   },
   {
    "year": 2024,
@@ -469,7 +563,8 @@
    "place": 3,
    "team": "F.U.J.",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2024/10/24/MCROW_2024.html"
+   "url": "https://www.czechultimate.cz/2024/10/24/MCROW_2024.html",
+   "lineup": "a1444|F.U.J."
   },
   {
    "year": 2024,
@@ -481,9 +576,10 @@
    "location": "Plzeň",
    "place": 2,
    "team": "F.U.J.",
-   "note": "F.U.J. B v semifinále (3.–4.)",
+   "note": "finále s Terrible Monkeys",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2024/07/24/BeachMCR2024.html"
+   "url": "https://www.czechultimate.cz/2024/07/24/BeachMCR2024.html",
+   "lineup": "a1387|F.U.J."
   },
   {
    "year": 2024,
@@ -497,7 +593,8 @@
    "team": "F.U.J.",
    "note": "o 3. místo 12:13 s Východním Blokem",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2024/07/21/FinalFour_2024.html"
+   "url": "https://www.czechultimate.cz/2024/07/21/FinalFour_2024.html",
+   "lineup": "a1386|F.U.J."
   },
   {
    "year": 2024,
@@ -511,7 +608,8 @@
    "team": "F.U.J.",
    "note": "semifinále 7:12 s PeaceEgg; umístění odvozeno",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2024/04/29/JMCR_2024.html"
+   "url": "https://www.czechultimate.cz/2024/04/29/JMCR_2024.html",
+   "lineup": "a1330|F.U.J."
   },
   {
    "year": 2024,
@@ -524,7 +622,8 @@
    "place": 3,
    "team": "F.U.J.",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2024/03/13/HMCR24.html"
+   "url": "https://www.czechultimate.cz/2024/03/13/HMCR24.html",
+   "lineup": "a1215|F.U.J."
   },
   {
    "year": 2024,
@@ -538,7 +637,161 @@
    "team": "F.U.J.",
    "note": "finále 9:14 s Terrible Monkeys",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2024/03/13/HMCR24.html"
+   "url": "https://www.czechultimate.cz/2024/03/13/HMCR24.html",
+   "lineup": "a1218|F.U.J."
+  },
+  {
+   "year": 2024,
+   "season": "outdoor",
+   "comp": "mcr",
+   "division": "mix",
+   "event": "MČR Mix – 1. liga",
+   "place": 4,
+   "note": "postup do Final Four",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1382",
+   "lineup": "a1382|F.U.J."
+  },
+  {
+   "year": 2024,
+   "season": "outdoor",
+   "comp": "kvali",
+   "division": "mix",
+   "event": "Kvalifikace MČR – Západ",
+   "place": 3,
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1348",
+   "lineup": "a1348|F.U.J."
+  },
+  {
+   "year": 2024,
+   "season": "outdoor",
+   "comp": "kvali",
+   "division": "open",
+   "event": "Kvalifikace MČR",
+   "place": 4,
+   "note": "umístění odvozeno ze zápasů",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1425",
+   "lineup": "a1425|F.U.J."
+  },
+  {
+   "year": 2024,
+   "season": "outdoor",
+   "comp": "kvali",
+   "division": "women",
+   "event": "Kvalifikace MČR",
+   "place": 5,
+   "note": "umístění odvozeno ze zápasů",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1413",
+   "lineup": "a1413|F.U.J."
+  },
+  {
+   "year": 2024,
+   "season": "beach",
+   "comp": "beach-mcr",
+   "division": "mix",
+   "event": "Plážové MČR",
+   "location": "Plzeň",
+   "place": 4,
+   "team": "F.U.J. B",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1390",
+   "lineup": "a1390|F.U.J. B"
+  },
+  {
+   "year": 2024,
+   "season": "indoor",
+   "comp": "hmcr",
+   "division": "mix",
+   "event": "Halové MČR",
+   "place": 2,
+   "note": "halová sezóna 2023/24; finále 9:14 s Durangou",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1141"
+  },
+  {
+   "year": 2024,
+   "season": "indoor",
+   "comp": "hmcr",
+   "division": "mix",
+   "event": "Halové MČR – 2. liga",
+   "place": 2,
+   "placeLabel": "2. (2. liga)",
+   "note": "halová sezóna 2023/24; finále 10:15 s BUFU",
+   "team": "F.U.J. B",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1153"
+  },
+  {
+   "year": 2024,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "open",
+   "event": "Kvalifikace HMČR – Praha",
+   "place": 3,
+   "note": "halová sezóna 2023/24",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1170",
+   "lineup": "a1170|F.U.J."
+  },
+  {
+   "year": 2024,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "women",
+   "event": "Kvalifikace HMČR – Praha",
+   "place": 2,
+   "note": "halová sezóna 2023/24",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1194"
+  },
+  {
+   "year": 2024,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "mix",
+   "event": "Kvalifikace HMČR – Praha",
+   "place": 3,
+   "placeLabel": "2.–3.",
+   "note": "halová sezóna 2023/24; umístění odvozeno ze zápasů",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1131",
+   "lineup": "a1131|F.U.J."
+  },
+  {
+   "year": 2024,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "mix",
+   "event": "Kvalifikace HMČR – Praha",
+   "place": 7,
+   "note": "halová sezóna 2023/24; umístění odvozeno ze zápasů",
+   "team": "F.U.J. B",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1133",
+   "lineup": "a1133|F.U.J. B"
+  },
+  {
+   "year": 2024,
+   "season": "indoor",
+   "comp": "junior",
+   "division": "junior-mix",
+   "event": "Juniorské halové MČR (U20)",
+   "place": 10,
+   "note": "halová sezóna 2023/24",
+   "team": "F.U.J.",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1070"
   },
   {
    "year": 2023,

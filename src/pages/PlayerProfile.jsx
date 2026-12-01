@@ -35,7 +35,7 @@ export default function PlayerProfile() {
       </div>
 
       {p.apps.length === 0 ? (
-        <p>Zatím nemáme žádnou sestavu, ve které by {p.name} figuroval/a. Sestavy jsou v archivu od sezóny 2025 – starší doplníme.</p>
+        <p>Zatím nemáme žádnou sestavu, ve které by {p.name} figuroval/a. Sestavy máme od halové sezóny 2023/24 – starší doplníme.</p>
       ) : (
         <>
           <p className="muted">Za F.U.J. od {firstYear} · divize: {divs.map((d) => DIVISIONS[d]).join(', ')}</p>

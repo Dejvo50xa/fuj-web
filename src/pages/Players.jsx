@@ -33,7 +33,7 @@ export default function Players() {
       </div>
 
       <h2>Všichni hráči a hráčky <small>({players.length})</small></h2>
-      <p className="muted">Klikni na jméno a uvidíš, kde všude hráč/ka za F.U.J. nastoupil/a a kolik má medailí. Sestavy jsou zatím k dispozici od sezóny 2025 (oficiální výsledky ČAU).</p>
+      <p className="muted">Klikni na jméno a uvidíš, kde všude hráč/ka za F.U.J. nastoupil/a a kolik má medailí. Sestavy máme od halové sezóny 2023/24 (oficiální výsledky ČAU a jejich archiv).</p>
       <div className="filters">
         <label className="grow">Hledat<input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Jméno, přezdívka nebo číslo…" /></label>
         <label>Řadit podle

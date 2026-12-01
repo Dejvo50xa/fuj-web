@@ -47,6 +47,7 @@ scripts/
   validate-data.mjs  spouští se před buildem
   import-vysledky.mjs stáhne umístění F.U.J. z vysledky.frisbee.cz
 docs/
+  ARCHIV-OBNOVA.md   jak byly obnoveny výsledky a sestavy ze starého systému (Internet Archive)
   RESEARCH.md        rešerše původního webu a zdrojů výsledků
   REVAMP-PLAN.md     plán redesignu po fázích
 ```
@@ -64,7 +65,7 @@ Nebo nech skript najít nové turnaje: `npm run import:vysledky` → `scripts/ou
 ## Jak přidat sestavu
 1. `npm run import:vysledky` stáhne z vysledky.frisbee.cz i soupisky → `scripts/out/lineups-candidates.json`.
 2. Zkopíruj sestavu do `src/data/lineups.json` a u výsledku v `results.json` doplň `"lineup": "<ID turnaje>|F.U.J."`.
-3. Starší turnaje (před 2025) zadej ručně ve stejném formátu `[číslo, "Jméno Příjmení", góly, asistence]` s `"stats": false`, pokud statistiky nejsou.
+3. Starší turnaje (před sezónou 2023/24) zadej ručně ve stejném formátu `[číslo, "Jméno Příjmení", góly, asistence]` s `"stats": false`, pokud statistiky nejsou.
 4. Pokud se hráč objeví pod dvěma jmény, přidej řádek do `player-aliases.json`.
 
 Profily hráčů a počty medailí se počítají automaticky (medaile = umístění 1–3 mimo kvalifikace).

@@ -20,6 +20,7 @@ export const SOURCES = {
   fujultimate: 'původní web fujultimate.cz',
   cau: 'czechultimate.cz',
   vysledky: 'vysledky.frisbee.cz',
+  archiv: 'archiv starých výsledků ČAU',
 }
 
 export const results = [...resultsData.results].sort(
