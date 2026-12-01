@@ -414,7 +414,8 @@
    "team": "F.U.J.",
    "note": "semifinále 10:11 s PeaceEgg",
    "source": "cau",
-   "url": "https://www.czechultimate.cz/2025/04/08/HMCRow.html"
+   "url": "https://www.czechultimate.cz/2025/04/08/HMCRow.html",
+   "lineup": "c2025-hmcr-w|F.U.J."
   },
   {
    "year": 2025,
@@ -456,7 +457,8 @@
    "place": 1,
    "note": "mistři ČR juniorů",
    "team": "F.U.J.",
-   "source": "archiv"
+   "source": "archiv",
+   "lineup": "c2025-jmcr|F.U.J."
   },
   {
    "year": 2025,
@@ -714,7 +716,8 @@
    "note": "halová sezóna 2023/24; finále 9:14 s Durangou",
    "team": "F.U.J.",
    "source": "archiv",
-   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1141"
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1141",
+   "lineup": "c2024-hmcr-mix|F.U.J."
   },
   {
    "year": 2024,
@@ -727,7 +730,8 @@
    "note": "halová sezóna 2023/24; finále 10:15 s BUFU",
    "team": "F.U.J. B",
    "source": "archiv",
-   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1153"
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1153",
+   "lineup": "c2024-hmcr-mix2|F.U.J. B"
   },
   {
    "year": 2024,
@@ -752,7 +756,8 @@
    "note": "halová sezóna 2023/24",
    "team": "F.U.J.",
    "source": "archiv",
-   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1194"
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1194",
+   "lineup": "c2024-kvali-hmcr-w|F.U.J."
   },
   {
    "year": 2024,
@@ -791,7 +796,8 @@
    "note": "halová sezóna 2023/24",
    "team": "F.U.J.",
    "source": "archiv",
-   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1070"
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1070",
+   "lineup": "c2024-jhmcr|F.U.J."
   },
   {
    "year": 2023,
@@ -1617,6 +1623,19 @@
    "team": "F.U.J.",
    "source": "cau",
    "url": "https://www.czechultimate.cz/mistrovstvi-republiky"
+  },
+  {
+   "year": 2024,
+   "season": "indoor",
+   "comp": "kvali",
+   "division": "u20",
+   "event": "Kvalifikace JHMČR U20 – Západ",
+   "place": 7,
+   "team": "F.U.J.",
+   "note": "halová sezóna 2023/24; umístění odvozeno ze zápasů",
+   "source": "archiv",
+   "url": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1101",
+   "lineup": "c2024-kvali-jhmcr|F.U.J."
   }
  ]
 }

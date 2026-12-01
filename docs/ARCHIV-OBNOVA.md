@@ -20,4 +20,10 @@ V `results.json` mají `"source": "archiv"` a odkaz na snímek, sestavy v `lineu
 3. Zajímavé typy stránek: `view=clubcard&club=21` (klub F.U.J.), `view=teamcard&team=…` (soupiska + zápasy), `view=teams&season=2024O&list=bystandings` (pořadí), `view=playercard&player=…` (1 692 karet hráčů – historie po sezónách).
 4. Fetch je nutné spouštět z prohlížeče na doméně web.archive.org (CORS); z běžného serveru funguje i `curl`.
 
-Karty hráčů (`playercard`) zatím nejsou zpracované – mohou doplnit statistiky z turnajů, kde se nezachovala karta týmu.
+## Karty hráčů (zpracováno)
+Z 1 550 uložených karet hráčů je 185 hráčů F.U.J. Každá karta má tabulku *Season · Event · Team · Games · Passes · Goals*. Z nich jsou složené sestavy, které na kartách týmů chyběly:
+- **HMČR Mix 2024** (stříbro) – 11 hráčů, F.U.J. B ve 2. lize – 11
+- JHMČR U20 2023/24 – 10, kvalifikace JHMČR – 11, kvalifikace HMČR Women Praha 2023/24 – 10
+- **HMČR Women 2025** a **JMČR U20 Open 2025** (titul) – jen 3, resp. 2 hráči → v datech `"partial": true`, na webu označené hvězdičkou.
+
+Karty hráčů archiv uložil převážně v srpnu–listopadu 2024, proto je sezóna 2024/25 pokrytá slabě.

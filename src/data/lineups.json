@@ -1,5 +1,5 @@
 {
- "_meta": {"source": "2025–2026: vysledky.frisbee.cz (/tournaments/<id>/team/<id>/roster/); 2023/24–2024/25: starý systém vysledky.frisbee.cz (Ultiorganizer) obnovený z Internet Archive – klíče a<team id>", "note": "Klíč = \"<ID turnaje>|<tým>\" (nový systém) nebo \"a<ID týmu>|<tým>\" (archiv). players: [číslo, \"Jméno Příjmení\", góly, asistence]. Archiv: asistence = přihrávky na gól. Sestavy před 2023 doplňuj ručně; bez statistik dej stats:false."},
+ "_meta": {"source": "2025–2026: vysledky.frisbee.cz (/tournaments/<id>/team/<id>/roster/); 2023/24–2024/25: starý systém vysledky.frisbee.cz (Ultiorganizer) obnovený z Internet Archive – klíče a<team id> (karty týmů) a c<…> (složeno z karet hráčů; partial = neúplná)", "note": "Klíč = \"<ID turnaje>|<tým>\" (nový systém) nebo \"a<ID týmu>|<tým>\" (archiv). players: [číslo, \"Jméno Příjmení\", góly, asistence]. Archiv: asistence = přihrávky na gól. Sestavy před 2023 doplňuj ručně; bez statistik dej stats:false."},
  "lineups": {
   "28|F.U.J.": {"stats": false, "players": [
     ["2", "Anna Walterová", 0, 0],
@@ -508,7 +508,8 @@
     ["3", "Martin Prach", 0, 3],
     ["57", "Matyáš Doubek", 3, 3],
     ["99", "Vít Vokroj", 1, 0],
-    ["23", "Vojtěch Prušák", 0, 0]
+    ["23", "Vojtěch Prušák", 0, 0],
+    ["", "Lucie Vávrová", 0, 0]
   ]},
   "a1444|F.U.J.": {"stats": false, "source": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=teamcard&team=1444", "players": [
     ["", "Adam Prchlík", 0, 0],
@@ -735,6 +736,78 @@
     ["", "Markéta Pilátová", 0, 0],
     ["", "Natálie Hurtová", 0, 0],
     ["", "Ondřej Krejča", 0, 0]
+  ]},
+  "c2024-hmcr-mix|F.U.J.": {"stats": false, "source": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=playercard", "players": [
+    ["", "František Vrbík", 0, 0],
+    ["", "Josef Vrbík", 0, 0],
+    ["", "Barbora Hrušáková", 0, 0],
+    ["", "Martina Hrubá", 0, 0],
+    ["", "Lucie Vávrová", 0, 0],
+    ["", "Dominika Kurzová", 0, 0],
+    ["", "Vojtěch Fišer", 0, 0],
+    ["", "Jan Tichý", 0, 0],
+    ["", "Matyáš Doubek", 0, 0],
+    ["", "Cyril Šimon", 0, 0],
+    ["", "Radka Masloviaková", 0, 0]
+  ]},
+  "c2024-hmcr-mix2|F.U.J. B": {"stats": false, "source": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=playercard", "players": [
+    ["", "Egor Starodubov", 0, 0],
+    ["", "Karel Vrbík", 0, 0],
+    ["", "Eliška Stanislavová", 0, 0],
+    ["5", "Lukáš Klimeš", 0, 0],
+    ["", "Ondřej Krejča", 0, 0],
+    ["", "Alex Strnad", 0, 0],
+    ["", "Kristýna Závorová", 0, 0],
+    ["", "Karolína Vodehnalová", 0, 0],
+    ["", "Anna Barboriková", 0, 0],
+    ["", "Jan Novák", 0, 0],
+    ["", "Michaela Čakrtová", 0, 0]
+  ]},
+  "c2024-jhmcr|F.U.J.": {"stats": false, "source": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=playercard", "players": [
+    ["", "František Vrbík", 0, 0],
+    ["", "Josef Vrbík", 0, 0],
+    ["", "Egor Starodubov", 0, 0],
+    ["", "Karel Vrbík", 0, 0],
+    ["", "Josefína Kyselá", 0, 0],
+    ["", "Natálie Hurtová", 0, 0],
+    ["", "Šárka Paulusová", 0, 0],
+    ["", "Vilém Gallus", 0, 0],
+    ["", "Eliška Stanislavová", 0, 0],
+    ["", "Petr Milner", 0, 0]
+  ]},
+  "c2024-kvali-hmcr-w|F.U.J.": {"stats": false, "source": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=playercard", "players": [
+    ["", "Natálie Hurtová", 0, 0],
+    ["", "Eliška Stanislavová", 0, 0],
+    ["", "Barbora Hrušáková", 0, 0],
+    ["", "Martina Hrubá", 0, 0],
+    ["", "Lucie Vávrová", 0, 0],
+    ["", "Magdaléna Kluhová", 0, 0],
+    ["", "Kristýna Závorová", 0, 0],
+    ["", "Karolína Vodehnalová", 0, 0],
+    ["", "Markéta Pilátová", 0, 0],
+    ["", "Radka Masloviaková", 0, 0]
+  ]},
+  "c2025-hmcr-w|F.U.J.": {"stats": true, "partial": true, "source": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=playercard", "players": [
+    ["", "Josefína Kyselá", 5, 3],
+    ["", "Radka Masloviaková", 10, 17],
+    ["", "Eva Mikušová", 14, 3]
+  ]},
+  "c2025-jmcr|F.U.J.": {"stats": false, "partial": true, "source": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=playercard", "players": [
+    ["", "Matěj Ludvík", 0, 0],
+    ["", "Šimon Tlustý", 0, 0]
+  ]},
+  "c2024-kvali-jhmcr|F.U.J.": {"stats": false, "source": "https://web.archive.org/web/2024/https://vysledky.frisbee.cz/?view=playercard", "players": [
+    ["", "František Vrbík", 0, 0],
+    ["", "Josef Vrbík", 0, 0],
+    ["", "Egor Starodubov", 0, 0],
+    ["", "Josefína Kyselá", 0, 0],
+    ["", "Natálie Hurtová", 0, 0],
+    ["", "Vilém Gallus", 0, 0],
+    ["", "Eliška Stanislavová", 0, 0],
+    ["", "Johana Milnerová", 0, 0],
+    ["", "Ondřej Krejča", 0, 0],
+    ["", "Alex Strnad", 0, 0],
+    ["", "Olívie Čápová", 0, 0]
   ]}
  }
 }

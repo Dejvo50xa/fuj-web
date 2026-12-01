@@ -114,11 +114,12 @@ export default function ResultsArchive() {
                 <td>{DIVISIONS[r.division]}</td>
                 <td>{r.team}</td>
                 <td className="note">{r.note}</td>
-                <td>{r.lineup ? <button className="link-btn" aria-expanded={open.has(i)} onClick={() => toggle(i)}>{open.has(i) ? 'skrýt' : `${lineups[r.lineup].players.length} hráčů`}</button> : <small className="muted">–</small>}</td>
+                <td>{r.lineup ? <button className="link-btn" aria-expanded={open.has(i)} onClick={() => toggle(i)}>{open.has(i) ? 'skrýt' : `${lineups[r.lineup].players.length} hráčů${lineups[r.lineup].partial ? ' *' : ''}`}</button> : <small className="muted">–</small>}</td>
                 <td>{r.url ? <a href={r.url} target="_blank" rel="noreferrer">{SOURCES[r.source]}</a> : <small>{SOURCES[r.source]}</small>}</td>
               </tr>
               {open.has(i) && (
                 <tr className="lineup-row"><td colSpan={8}>
+                  {lineups[r.lineup].partial && <p className="muted">* Neúplná sestava – obnovena jen z karet hráčů, které se zachovaly v archivu.</p>}
                   <ul className="lineup">
                     {lineups[r.lineup].players.map(([n, name, g, a]) => (
                       <li key={name}><span className="num">{n || ''}</span><Link to={`/hrac/${playerSlug(name)}/`}>{name}</Link>{lineups[r.lineup].stats && <small> {g}+{a}</small>}</li>
