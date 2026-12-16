@@ -1,3 +1,4 @@
+import HeaderGallery from "./components/HeaderGallery.jsx"
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { assets, nav } from './config.js'
@@ -31,7 +32,8 @@ export default function App() {
       <a className="skip-link" href="#content">{lang === 'en' ? 'Skip to content' : 'Přejít k obsahu webu'}</a>
       <LangSwitch />
       <header className={`site-header ${isHome ? 'is-home' : 'is-sub'}`}>
-        <div className="custom-header" style={{ backgroundImage: `url(${assets.headerHome})` }}>
+        <div className="custom-header" style={isHome ? undefined : { backgroundImage: `url(${assets.headerHome})` }}>
+          {isHome && <HeaderGallery lang={lang} />}
           <div className="site-branding">
             <Link to="/" className="custom-logo-link"><img src={assets.logoWhite} alt="F.U.J. logo" /></Link>
             <div>

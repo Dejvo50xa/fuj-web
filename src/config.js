@@ -3,7 +3,7 @@
 const WP = 'https://fujultimate.cz/wp-content/uploads'
 
 export const assets = {
-  headerHome: `${WP}/2023/06/cropped-01-2-1.jpg`,
+  headerHome: "/img/cropped-01-2-1.webp",
   logoWhite: `${WP}/2020/03/fujface_300dpi_transparent_white-e1585513279590.png`,
   naborPoster: `${WP}/2023/04/final-OUTDOOR-1-724x1024.png`,
 }
